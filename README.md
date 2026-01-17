@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I’m Farhad Uddin👋
 
-<!--
-**Farhad-UddinS/Farhad-UddinS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a data-focused problem solver and a **Master’s graduate from RMIT University**, where I completed my **Master of Analytics**.  
+I’m currently looking to land a **Data Analyst role** and build a long-term career in the data analytics field by turning data into meaningful insights.
 
-Here are some ideas to get you started:
+## Currently
+- Actively seeking a **Data Analyst / Data Analytics role**
+- Working on data analysis and dashboard projects using real-world datasets
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I Use
+- Power BI  
+- Excel  
+- Python  
+- R  
+- SQL  
+
+## How to Reach Me
+📧 Email: farhaduddin884@gmail.com  
+💼 LinkedIn: www.linkedin.com/in/farhad-uddin-6b30991b9
